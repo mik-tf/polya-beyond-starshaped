@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet and Neumann Laplacians; non-star-shaped domains; conformal exterior metric; trapped rays; Weyl asymptotics; Lean 4.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25569903](https://doi.org/10.5281/zenodo.25569903). CC BY 4.0.*
 
 # Counting vibrations {#sec.counting}
 

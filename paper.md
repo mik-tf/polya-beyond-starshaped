@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet and Neumann Laplacians; non-star-shaped domains; conformal exterior metric; gliding rays; trapping; Weyl asymptotics; Lean 4.
 
-*Version 1.0, 2026-12-23. Preprint. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25569903](https://doi.org/10.5281/zenodo.25569903). Preprint. This work is licensed under CC BY 4.0.*
 
 # Introduction and Main Results {#sec.intro}
 
@@ -398,7 +398,7 @@ Under (T), (F) and (H\*) the conformal exterior method gives the bounds of Theor
 
 The paper uses no data. The directory `lean/`, distributed with this paper, holds the Lean 4 package (`OrderedField.lean`, `ReflectionMonotonicity.lean`, `ConformalScaling.lean`, `TierConstants.lean`, `Assembly.lean`, `AxiomsCheck.lean`) and its `README.md`. The directory `code/` holds two short Python scripts and their outputs: an exact rational check of the constants of Theorem \ref{thm:main}, and a floating point sanity check of the five minorants on a grid, which is not a proof.
 
-The code and data are archived at https://github.com/mik-tf/polya-beyond-starshaped; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/polya-beyond-starshaped (DOI: 10.5281/zenodo.25569903).
 
 # Use of AI {#sec.ai .unnumbered}
 

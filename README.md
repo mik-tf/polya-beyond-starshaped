@@ -1,6 +1,6 @@
 # Asymptotic Dirichlet and Neumann Pólya Bounds Beyond Star-Shaped Domains via Conformal Exterior Metrics
 
-(DOI to be added)
+(DOI: [10.5281/zenodo.25569903](https://doi.org/10.5281/zenodo.25569903))
 
 Two-term Dirichlet and Neumann Pólya bounds at high frequency for smooth bounded domains that need not be star-shaped, using a conformal metric on the exterior. Ivrii's periodic billiard hypothesis is not assumed. The geometric part is proved in the paper; the spectral part builds on the author's unrefereed preprint https://doi.org/10.5281/zenodo.25467547.
 
@@ -40,4 +40,6 @@ cd lean && lake build
 - Research manuscripts and figures: CC BY 4.0 (`LICENSE-paper.md`).
 - Verification scripts and Lean 4 code: MIT (`LICENSE`).
 
-Version 1.0, 2026-12-23.
+Version 1.0.1, 2026-12-23.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569903.svg)](https://doi.org/10.5281/zenodo.25569903)
