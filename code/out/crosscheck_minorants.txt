@@ -1,0 +1,6 @@
+P2+: grid mean = 0.297500000, P(0) = 0, x - P(x) >= 0 at 100000 grid points
+P2V: grid mean = 0.333333333, P(0) = 0, x - P(x) >= 0 at 100000 grid points
+P3+rat: grid mean = 0.340000000, P(0) = 0, x - P(x) >= 0 at 100000 grid points
+P3V: grid mean = 0.375000000, P(0) = 0, x - P(x) >= 0 at 100000 grid points
+P4V: grid mean = 0.400000000, P(0) = 0, x - P(x) >= 0 at 100000 grid points
+PASS

@@ -1,0 +1,38 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Asymptotic Dirichlet and Neumann Pólya Bounds Beyond Star-Shaped Domains via Conformal Exterior Metrics",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>Two-term Dirichlet and Neumann Pólya bounds at high frequency for a class of smooth bounded domains that need not be star-shaped, without Ivrii's periodic billiard hypothesis. The geometric part is proved in the paper; the spectral part builds on the author's unrefereed preprint https://doi.org/10.5281/zenodo.25467547. Includes Lean 4 files for the algebraic core only.</p>",
+  "keywords": [
+    "Pólya's conjecture",
+    "Dirichlet and Neumann Laplacians",
+    "non-star-shaped domains",
+    "conformal exterior metric",
+    "gliding rays",
+    "trapping",
+    "Weyl asymptotics",
+    "Lean 4"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/polya-beyond-starshaped",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25467547",
+      "relation": "continues",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ],
+  "version": "1.0"
+}
