@@ -2,7 +2,7 @@
 
 (DOI: [10.5281/zenodo.25569903](https://doi.org/10.5281/zenodo.25569903))
 
-Two-term Dirichlet and Neumann Pólya bounds at high frequency for smooth bounded domains that need not be star-shaped, using a conformal metric on the exterior. Ivrii's periodic billiard hypothesis is not assumed. The geometric part is proved in the paper; the spectral part builds on the author's unrefereed preprint https://doi.org/10.5281/zenodo.25467547.
+An independent, self-contained conformal-exterior-metric proof of unconditional two-term Dirichlet and Neumann Pólya bounds at high frequency for smooth bounded domains that need not be star-shaped, without assuming Ivrii's periodic billiard hypothesis. Stronger unconditional asymptotic bounds ($c = 1/2$ in all $d \ge 2$ and $c = 3/5$ in $d = 2$) for all bounded smooth Euclidean domains were already proved by Filonov and Safarov (Funct. Anal. Appl. 44 (2010), 286-294, Theorem 1.4 and proof of Theorem 2.1 at (2.3), with Vorobets 1994) and Glutsyuk and Kudryashov (J. Mod. Dyn. 6 (2012), Theorem 2). Version 1.1 proves both the geometric non-trapping part and the full spectral transfer unconditionally and self-containedly in `paper.md`.
 
 ## Main Result
 
@@ -40,6 +40,6 @@ cd lean && lake build
 - Research manuscripts and figures: CC BY 4.0 (`LICENSE-paper.md`).
 - Verification scripts and Lean 4 code: MIT (`LICENSE`).
 
-Version 1.0.1, 2026-12-23.
+Version 1.1, 2026-12-26.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569903.svg)](https://doi.org/10.5281/zenodo.25569903)

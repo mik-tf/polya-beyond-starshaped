@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>Two-term Dirichlet and Neumann Pólya bounds at high frequency for a class of smooth bounded domains that need not be star-shaped, without Ivrii's periodic billiard hypothesis. The geometric part is proved in the paper; the spectral part builds on the author's unrefereed preprint https://doi.org/10.5281/zenodo.25467547. Includes Lean 4 files for the algebraic core only.</p>",
+  "description": "<p>An independent, self-contained conformal-exterior-metric proof of unconditional two-term Dirichlet and Neumann Pólya bounds at high frequency for smooth bounded ball-like domains that need not be star-shaped (under finite contact and a no-hugging condition), without Ivrii's periodic billiard hypothesis. Stronger unconditional bounds (c = 1/2 in all d >= 2 and c = 3/5 in d = 2) for all bounded smooth Euclidean domains were already proved by Filonov and Safarov (Funct. Anal. Appl. 44 (2010), 286-294, Theorem 1.4 and proof of Theorem 2.1 at (2.3)) and Glutsyuk and Kudryashov (J. Mod. Dyn. 6 (2012), Theorem 2). Version 1.1 makes the spectral transfer (relative inside-outside duality, unsmoothed two-term relative spectral-shift asymptotics, and Vasy total-field propagation) completely self-contained and unconditional. Includes Lean 4 files for the algebraic core only.</p>",
   "keywords": [
     "Pólya's conjecture",
     "Dirichlet and Neumann Laplacians",
@@ -34,5 +34,5 @@
       "resource_type": "publication-article"
     }
   ],
-  "version": "1.0.1"
+  "version": "1.1"
 }

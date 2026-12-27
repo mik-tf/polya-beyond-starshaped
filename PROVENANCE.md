@@ -8,6 +8,7 @@
 | 2026-12-22 | Pass 3: hostile referee fixes, Lean build audit, companion introduction drafted | `f4b845ee` |
 | 2026-12-22 | Pass 4: audit of proofs and citations | `ac37cb5d` |
 | 2026-12-22 | Release preparation: front matter, closing sections, figure, literature search, PDFs | the commit that adds this file |
+| 2026-12-26 | Version 1.1: self-contained unconditional spectral transfer (U1+U2) and Filonov-Safarov/Glutsyuk-Kudryashov prior-art credit | `v1.1-unconditional-u1-u2` |
 
 ## Authorship
 

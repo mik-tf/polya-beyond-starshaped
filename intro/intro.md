@@ -2,7 +2,7 @@
 title: "Counting the High Notes of Bent and Curled Drums"
 description: "A plain-language companion introduction to Asymptotic Dirichlet and Neumann Pólya Bounds Beyond Star-Shaped Domains via Conformal Exterior Metrics."
 author: "Michaël Perreault"
-date: "2026-12-23"
+date: "2026-12-26"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet and Neumann Laplacians; non-star-shaped domains; conformal exterior metric; trapped rays; Weyl asymptotics; Lean 4.
 
-*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25569903](https://doi.org/10.5281/zenodo.25569903). CC BY 4.0.*
+*Version 1.1, 2026-12-26. DOI: [10.5281/zenodo.25569903](https://doi.org/10.5281/zenodo.25569903). CC BY 4.0.*
 
 # Counting vibrations {#sec.counting}
 
@@ -38,7 +38,7 @@ $$N_D(\Omega,k^2) \le W_d(k) \le N_N(\Omega,k^2) \quad \text{for every } k.$$
 
 The conjecture is known for shapes that tile space [Pol61], for balls when the wall is clamped and for the disk when it is free [FLPS23], and for simply connected planar domains [TW26a, TW26b]. For balls with a free wall in every dimension, a recent preprint [Li26] announces a proof. For general domains it is open.
 
-The next term in the count is of size $B_d(k)$, which is proportional to the area of the wall. If periodic billiard paths inside the cavity are negligible, a theorem of Ivrii [Ivr80] says that the clamped count is $W_d - B_d$ and the free count is $W_d + B_d$, up to a smaller error. That gives Pólya's inequality for large $k$. The condition on billiard paths is not known for all smooth domains in dimension three and higher. For planar domains a recent preprint [HHZ26], not yet refereed, announces a proof; if it is correct, it gives the full boundary term in the plane. The paper does not use this condition. It proves a weaker statement, with a definite fraction $c$ of the boundary term in place of all of it.
+The next term in the count is of size $B_d(k)$, which is proportional to the area of the wall. If periodic billiard paths inside the cavity are negligible, a theorem of Ivrii [Ivr80] says that the clamped count is $W_d - B_d$ and the free count is $W_d + B_d$, up to a smaller error. Without Ivrii's hypothesis, Filonov and Safarov [FS10] (with [Vor94]) and Glutsyuk and Kudryashov [GK12] already proved unconditional high-frequency bounds with fractions $c = 1/2$ in every dimension and $c = 3/5$ in the plane for every bounded smooth Euclidean domain. For planar domains a recent preprint [HHZ26], not yet refereed, also announces the full boundary term. The accompanying paper does not use Ivrii's hypothesis or interior wave parametrices; instead it gives an independent conformal-exterior-metric scattering proof for cavities that bend or curl beyond star-shape.
 
 # Looking from the outside {#sec.outside}
 
@@ -86,12 +86,12 @@ These examples show how far the hypotheses reach. The result also has clear limi
 
 Four limits mark the edge of the result.
 
-- It is a statement about large $k$. It does not say how large, and it does not prove Pólya's inequality at every frequency.
-- In the plane, the inequality itself is already known at every frequency for simply connected domains [TW26a, TW26b]. The new planar content is the size of the gap.
-- Cavities with a deep bowl-like hollow, solid rings, and walls with flat pieces are not covered.
-- The proof builds on the exterior method of [Per26], and the reader needs that paper for the scattering part.
+- Stronger unconditional asymptotic bounds ($c = 1/2$ in all dimensions and $c = 3/5$ in the plane) for all bounded smooth Euclidean domains were already established by Filonov and Safarov [FS10] (with [Vor94]) and Glutsyuk and Kudryashov [GK12]; no priority claim is made over those results.
+- It is a statement about large $k$. It does not say how large, and it does not prove Pólya's inequality at every frequency (in the plane, the all-frequency inequality is already known for simply connected domains [TW26a, TW26b]).
+- Cavities with a deep bowl-like hollow, solid rings, and walls with flat pieces are not covered by the conformal exterior method.
+- Version 1.1 proves both the geometric part and the entire spectral scattering transfer self-containedly and unconditionally inside the paper.
 
-A small Lean 4 package checks the algebra by computer: the jump at reflections, the choice of the steepness of the outside geometry, the constants $c$ and their order, and the final comparison. The geometric steps, and the scattering estimate for an exterior with an obstacle, are proved in the paper. The rest of the scattering argument comes from [Per26], a preprint that has not been refereed. None of these steps is checked by computer.
+A small Lean 4 package checks the algebra by computer: the jump at reflections, the choice of the steepness of the outside geometry, the constants $c$ and their order, and the final comparison. The geometric steps and the full spectral scattering transfer are proved analytically in the paper; none of those analytic PDE steps is checked by computer.
 
 # Use of AI {#sec.ai .unnumbered}
 
@@ -104,6 +104,8 @@ The hypotheses, the statements and the proofs are in the accompanying research p
 # References {#sec.refs .unnumbered}
 
 [FLPS23] N. Filonov, M. Levitin, I. Polterovich, D. A. Sher, "Pólya's conjecture for Euclidean balls", Invent. Math. 234 (2023), 129-169. https://doi.org/10.1007/s00222-023-01198-1
+
+[FS10] N. D. Filonov, Yu. G. Safarov, "Asymptotic estimates of the difference between the Dirichlet and Neumann counting functions", Funct. Anal. Appl. 44 (2010), 286-294. https://doi.org/10.1007/s10688-010-0039-5
 
 [GK12] A. Glutsyuk, Yu. Kudryashov, "No planar billiard possesses an open set of quadrilateral trajectories", J. Mod. Dyn. 6 (2012), 287-326.
 
